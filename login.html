@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Club</title>
+     <link rel="shortcut icon" href="asset/img.png" type="image/x-icon">
+    <!-- Fav Icon  -->
+     <link rel="shortcut icon" href="mpi.png" type="image/x-icon">
+    <!-- Font Link  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@100..800&display=swap" rel="stylesheet">
+    <!-- Fontawsome Link  -->
+    <script src="https://kit.fontawesome.com/89cb6b3c9e.js" crossorigin="anonymous"></script>
+    <!-- Tailwind Link  -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        *{
+              font-family: "Anek Bangla", sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-100 via-sky-200 to-blue-300 w-full h-screen">
+    <header class="bg-[#7ac9eea4]">
+         <nav class="flex items-center justify-between w-10/12 m-auto p-4">
+        <div class="flex items-center justify-between gap-4">
+            <img class="w-10" src="mpi.png" alt="">
+            <div>
+                <h1 class="font-bold">MC Club</h1>
+                <p class="text-sm opacity-60">Computer Science</p>
+            </div>
+            
+        </div>
+        <!-- Avatar  -->
+        <div class="flex items-center justify-between">
+         <div class="flex gap-2">
+    <div class="dropdown dropdown-end">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-circle avatar">
+        <div class="rounded-full">
+          <img
+            alt="Tailwind CSS Navbar component"
+            src="mpi.png" />
+        </div>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-20 p-2 shadow">
+        <li>
+          <a>
+            Profile
+          </a>
+        </li>
+        <li><a>Settings</a></li>
+        <li><a>Logout</a></li>
+      </ul>
+    </div>
+  </div>
+        </div>
+    </nav>
+    </header>
+    <main>
+    <div class="absolute md:hidden top-7 left-5">
+      
+
+
+      <div class="drawer">
+  <input id="my-drawer-1" type="checkbox" class="drawer-toggle" />
+  <div class="drawer-content">
+    <!-- Page content here -->
+    <label for="my-drawer-1" class= "btn-xs drawer-button focus:bg-slate-200">
+      <i class="fa-solid fa-bars"></i>
+    </label>
+  </div>
+  <div class="drawer-side">
+    <label for="my-drawer-1" aria-label="close sidebar" class="drawer-overlay"></label>
+    <ul class="menu bg-base-200 min-h-full w-50 p-4">
+      <!-- Sidebar content here -->
+       <h1 class="border-b pb-1 font-semibold">মেনু সমূহ</h1>
+      <li class="mt-2"><a>হোম</a></li>
+      <li><a>নোটিশ</a></li>
+      <li><a>রেজাল্ট</a></li>
+      <li><a>যোগাযোগ</a></li>
+    </ul>
+  </div>
+</div>
+
+    </div>
+<section class="p-5">
+   <div class="sm:w-[380px] h-[400px] mx-auto p-7 mt-28 bg-[white] rounded-2xl">
+        <div class="text-center mb-5">
+      <h2 class="text-2xl text-green-500 font-medium">লগইন করুন</h2>
+      <p class="text-sm text-green-800">Computer Club</p> 
+        </div>
+      <form class="text-sm">
+        <div>
+          <label>রোল অথবা ফোন</label><br>
+          <input class="mt-2 w-full border-2 border-gray-100 py-2 rounded-xl indent-3 focus:outline-green-200 " type="text" placeholder="868692 অথবা 019xxxxxxxx">
+        </div>
+        <br>
+        <div>
+          <label>পাসওয়ার্ড</label><br>
+          <input class="mt-2 w-full border-2 border-gray-100 focus:outline-green-200  py-2 rounded-xl indent-3" type="password" placeholder="********">
+        </div>
+        <br>
+        <div class="text-center">
+            <button class="text-base bg-green-400 hover:bg-green-600 duration-200  text-white font-semibold w-full py-3 rounded-xl" type="submit">লগইন</button>
+        <p class="mt-4">অ্যাকাউন্ট নেই? <a class="text-green-600 hover:text-[#1d5aff]" href="#">রেজিস্টার করুন</a>
+        </p>
+        </div>
+        
+      </form>
+    </div> 
+</section>
+    
+  </main>
+    <footer>
+
+    </footer>
+</html> 
+</body>  
