@@ -3,6 +3,8 @@ const home=()=>{
     const main = document.getElementById("main")
     main.style.display="block"
     executive.style.display="none"
+    executive.style.transition = "opacity 1s ease";
+
     
 }
 

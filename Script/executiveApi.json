@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "name": "Ashraful Islam",
+    "position": "President",
+    "image": "https://i.ibb.co.com/677HWb9L/Ashraful.jpg",
+    "facebook": "https://www.facebook.com/Muhammad.Ashraful.Islam.SS",
+    "linkedin": "https://www.linkedin.com/in/md-ashraful-islam0/",
+    "Email": "ashrafulislam2174@gmail.com"
+  },
+  {
+    "id": 2,
+    "name": "Shanjed",
+    "position": "Vice President",
+    "image": "asset/Events/guest.png",
+    "facebook": "#",
+    "linkedin": "#",
+    "Email": "#"
+  },
+  {
+    "id": 3,
+    "name": "Naim",
+    "position": "General Secretary",
+    "image": "https://i.ibb.co.com/PsTh0Vx5/Naim.jpg",
+    "facebook": "https://www.facebook.com/naim.islam.moaz",
+    "linkedin": "https://www.linkedin.com/in/md-naim-a09736347?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    "Email": "naim27018@gmail.com"
+  },
+  {
+    "id": 4,
+    "name": "Walid bin Sami",
+    "position": "Joint Secretary",
+    "image": "asset/Events/guest.png",
+    "facebook": "#",
+    "linkedin": "#",
+    "Email": "#"
+  },
+  {
+    "id": 5,
+    "name": "Shamrat Shahjahan",
+    "position": "Treasurer",
+    "image": "asset/Events/guest.png",
+    "facebook": "#",
+    "linkedin": "#",
+    "Email": "#"
+  },
+  {
+    "id": 6,
+    "name": "Ilias Hossain",
+    "position": "Organizing Secretary",
+    "image": "asset/Events/guest.png",
+    "facebook": "#",
+    "linkedin": "#",
+    "Email": "#"
+  },
+  {
+    "id": 7,
+    "name": "Sujad Mia",
+    "position": "Event Managment Secretary",
+    "image": "asset/Events/guest.png",
+    "facebook": "#",
+    "linkedin": "#",
+    "Email": "#"
+  },
+  {
+    "id": 8,
+    "name": "Souda Yousura Umama",
+    "position": "Position Loading...",
+    "image": "asset/Events/guest.png",
+    "facebook": "#",
+    "linkedin": "#",
+    "Email": "#"
+  },
+  {
+    "id": 9,
+    "name": "Shihab Ahmed",
+    "position": "PR Relation & Info Secretary",
+    "image": "asset/Events/guest.png",
+    "facebook": "#",
+    "linkedin": "#",
+    "Email": "#"
+  },
+  {
+    "id": 10,
+    "name": "Kaniz Fatema Keya",
+    "position": "PR Relation & Info Secretary",
+    "image": "asset/Events/guest.png",
+    "facebook": "#",
+    "linkedin": "#",
+    "Email": "#"
+  },
+  {
+    "id": 11,
+    "name": "Farzana Aktar Papiya",
+    "position": "Media & Design Secretary",
+    "image": "asset/Events/guest.png",
+    "facebook": "#",
+    "linkedin": "#",
+    "Email": "#"
+  },
+  {
+    "id": 12,
+    "name": "Sarowar A Jahin",
+    "position": "Creative & Design Secretary",
+    "image": "asset/Events/guest.png",
+    "facebook": "#",
+    "linkedin": "#",
+    "Email": "#"
+  },
+  {
+    "id": 13,
+    "name": "Reyan Hassan",
+    "position": "Tech & innovation Secretary",
+    "image": "asset/Events/guest.png",
+    "facebook": "#",
+    "linkedin": "#",
+    "Email": "#"
+  },
+  {
+    "id": 14,
+    "name": "Rafiul Islam",
+    "position": "Web Developer",
+    "image": "https://i.ibb.co.com/mVY1ZzxC/img.png",
+    "facebook": "https://www.facebook.com/rafidmn",
+    "linkedin": "https://www.linkedin.com/in/mdrafiulislam37/",
+    "Email": "#"
+  },
+  {
+    "id": 15,
+    "name": "Fahim Islam",
+    "position": "Cyber Security Expert",
+    "image": "asset/Events/guest.png",
+    "facebook": "#",
+    "linkedin": "#",
+    "Email": "#"
+  },
+  {
+    "id": 16,
+    "name": "Arif Hossen",
+    "position": "Software Developer",
+    "image": "asset/Events/guest.png",
+    "facebook": "#",
+    "linkedin": "#",
+    "Email": "#"
+  },
+  {
+    "id": 17,
+    "name": "Raian Tasnim",
+    "position": "Graphics Designer",
+    "image": "asset/Events/guest.png",
+    "facebook": "#",
+    "linkedin": "#",
+    "Email": "#"
+  },
+  {
+    "id": 18,
+    "name": "Mushfiq Hasan",
+    "position": "Web Developer",
+    "image": "asset/Events/guest.png",
+    "facebook": "#",
+    "linkedin": "#",
+    "Email": "#"
+  }
+]
